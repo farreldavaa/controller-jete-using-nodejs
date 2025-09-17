@@ -1,0 +1,13 @@
+# Ignore dependencies
+node_modules/
+
+# Ignore VSCode settings
+.vscode/
+
+# Ignore OS junk files
+.DS_Store
+Thumbs.db
+
+# Ignore executables
+*.exe
+*.msi
